@@ -8,7 +8,7 @@ description: >
 
 # Hand Drawn: קו שמצטייר
 
-אין כאן מנוע חדש. זו אנימציית SVG של קו בתוך קומפוזיציית HyperFrames/GSAP. מקור הטכניקה: `.claude/skills/hyperframes-keyframes/SKILL.md` (stroke draw). קרא אותו וקרא את `hyperframes-core` לפני כתיבת HTML.
+אין כאן מנוע חדש. זו אנימציית SVG של קו בתוך קומפוזיציית HyperFrames/GSAP. מקור הטכניקה: `.claude/skills/hyperframes/references/motion.md` (stroke draw). קרא אותו וקרא את `hyperframes` (`SKILL.md`) לפני כתיבת HTML.
 
 ## מתכון
 1. צור צורה כ-`<path>` (המר צורות פשוטות ל-path). רק `stroke`, בלי `fill` בזמן הציור.
