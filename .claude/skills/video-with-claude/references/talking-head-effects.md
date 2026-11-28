@@ -35,9 +35,9 @@
 התמלול הקולי שגה בכמה שמות (למשל "Clone Road", "Day Dial" נשמע כ"Day Dial" נכון, "Predict Keyes"). השמות בטבלה מתוקנים לפי הלוח שבפריימים, ויש בהם אי-ודאות.
 
 ## מה לקחת לעבודה שלנו
-1. **גרפיקה מאחורי האדם ומולו:** דורש הפרדת נושא (matting). בסקילים שלנו: `embedded-captions` (מתעד matting מקומי), `talking-head-recut` (שכבות גרפיקה על סרטון שלא נגע בו), `media-use` (`remove-background`).
+1. **גרפיקה מאחורי האדם ומולו:** דורש הפרדת נושא (matting). בסקילים שלנו: `hyperframes` (`references/captions.md`) (מתעד matting מקומי), `hyperframes` (`references/overlays.md`) (שכבות גרפיקה על סרטון שלא נגע בו), `media-use` (`remove-background`).
 2. **קצב:** אפקט חדש כל ~0.7 שנייה בסרטון הדגמה. זו בחירת יוצר ולא כלל. בסרטון תוכן מקסימום אפקט אחד לרעיון.
-3. **תג על המסך שמנווט:** לוח אינדקס מדגיש את הנקודה הנוכחית. אפשר ליישם כאלמנט HTML בקומפוזיציה (סקיל `hyperframes-core`).
+3. **תג על המסך שמנווט:** לוח אינדקס מדגיש את הנקודה הנוכחית. אפשר ליישם כאלמנט HTML בקומפוזיציה (סקיל `hyperframes` (`SKILL.md`)).
 4. **סגנונות חומר:** נייר/עיתון, שטר, מנגה/הדפס. שימושי כשרוצים "מראה מוחשי" לאדם. מסלול איור: `keyframe-images`.
 5. **מיפוי לאוצר המילים שלנו (ראה `SKILL.md`):** Sketch Words ו-Orbit Ring קרובים ל-Stroke Draw וכתיב קינטי; Layer Explode ו-Blow Away קרובים לחלקיקים/Stagger.
 
@@ -54,25 +54,25 @@
 
 | פקודה | תיאור (כפי שנכתב) | הקרוב אצלנו |
 |---|---|---|
-| `/liquid-glass` | כתוביות ועדשה בסגנון זכוכית | `embedded-captions` |
-| `/depth-title` | מילים תלת-ממדיות מאחורי האדם | `embedded-captions`, `talking-head-recut` |
-| `/kinetic-captions` | כתוביות תלת-ממדיות מילה אחר מילה | `embedded-captions` |
-| `/cinematic-trailer` | מראה טריילר קולנועי | `media-use` (grading), `motion-graphics` |
-| `/neon-outline` | קו ניאון ושלטים סביב האדם | `talking-head-recut` |
-| `/glitch-hud` | HUD עתידני ותקלות | `hyperframes-registry` (גליץ'), `motion-graphics` |
-| `/card-flip-3d` | כרטיס תלת-ממדי שמתהפך | `hyperframes-animation` (Three.js) |
-| `/infinite-zoom` | מסגרות בתוך מסגרות | `hyperframes-keyframes` (זום) |
-| `/ui-depth-reel` | חלונות אפליקציה צפים | `motion-graphics` (UI) |
-| `/news-broadcast` | חבילת חדשות מתפרצות | `motion-graphics` (lower-third) |
-| `/explainer-panel-reel` | תרשים שלב אחר שלב | `faceless-explainer`, `motion-graphics` |
-| `/swiss-grid` | עיצוב כרזה שוויצרי | `hyperframes-creative` (טיפוגרפיה) |
+| `/liquid-glass` | כתוביות ועדשה בסגנון זכוכית | `hyperframes` (`references/captions.md`) |
+| `/depth-title` | מילים תלת-ממדיות מאחורי האדם | `hyperframes` (`references/captions.md`), `hyperframes` (`references/overlays.md`) |
+| `/kinetic-captions` | כתוביות תלת-ממדיות מילה אחר מילה | `hyperframes` (`references/captions.md`) |
+| `/cinematic-trailer` | מראה טריילר קולנועי | `media-use` (grading), `hyperframes` (`references/motion.md`) |
+| `/neon-outline` | קו ניאון ושלטים סביב האדם | `hyperframes` (`references/overlays.md`) |
+| `/glitch-hud` | HUD עתידני ותקלות | `hyperframes-registry` (גליץ'), `hyperframes` (`references/motion.md`) |
+| `/card-flip-3d` | כרטיס תלת-ממדי שמתהפך | `hyperframes` (`references/motion.md`) (Three.js) |
+| `/infinite-zoom` | מסגרות בתוך מסגרות | `hyperframes` (`references/motion.md`) (זום) |
+| `/ui-depth-reel` | חלונות אפליקציה צפים | `hyperframes` (`references/motion.md`) (UI) |
+| `/news-broadcast` | חבילת חדשות מתפרצות | `hyperframes` (`references/motion.md`) (lower-third) |
+| `/explainer-panel-reel` | תרשים שלב אחר שלב | `hyperframes` (`references/types/explainer.md`), `hyperframes` (`references/motion.md`) |
+| `/swiss-grid` | עיצוב כרזה שוויצרי | `hyperframes` (`references/look.md`) (טיפוגרפיה) |
 | `/scrapbook-collage` | קולאז' נייר בסגנון זין | `keyframe-images` (נייר גזור) |
-| `/cutout-grid` | רשת פופ-ארט של האדם | `talking-head-recut` |
-| `/ranking-format` | ספירה לאחור/דירוג תלת-ממדי | `motion-graphics` (ספירת מספרים) |
+| `/cutout-grid` | רשת פופ-ארט של האדם | `hyperframes` (`references/overlays.md`) |
+| `/ranking-format` | ספירה לאחור/דירוג תלת-ממדי | `hyperframes` (`references/motion.md`) (ספירת מספרים) |
 
 ## מה לקחת
 1. **ברירת מחדל "שקט" היא מלכודת:** העריכות של הכלי יוצאות בלי קול. אצלנו הקול הוא חלק מהתסריט, לכן תמיד לציין במפורש לשמור קול.
-2. **מבנה של "פקודה אחת לסגנון":** אפשר לחקות אצלנו בסקילים קטנים לכל סגנון, אבל אין בכך צורך כל עוד `talking-head-recut` ו-`embedded-captions` מכסים את המשפחה. לא נבנה 15 סקילים בלי בקשה.
+2. **מבנה של "פקודה אחת לסגנון":** אפשר לחקות אצלנו בסקילים קטנים לכל סגנון, אבל אין בכך צורך כל עוד `hyperframes` (`references/overlays.md`) ו-`hyperframes` (`references/captions.md`) מכסים את המשפחה. לא נבנה 15 סקילים בלי בקשה.
 3. **סגנונות כיוון:** שימושי כרשימת ברירה לשאלת הרפרנס בשלב 0 של `video-with-claude` ("איזה מהמראות האלה?").
 
 ## מה לא ידוע

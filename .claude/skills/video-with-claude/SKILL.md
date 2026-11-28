@@ -46,21 +46,28 @@ description: >
 
 ### טכניקות עריכה נוספות (הצע כשמתאים, בשפה פשוטה)
 - **צבע (Color Grade):** צילום כהה, שטוח או בלי אופי, או בקשה למראה (קולנועי, חם, רטרו). סקיל: `media-use` (`references/grading.md`; `grade-compare` להשוואה). הצע ותצוגה מקדימה, לעולם לא "תיקון" אוטומטי שמשנה מראה שנבחר בכוונה.
-- **חיתוכים לפי קצב (Beats and Cuts):** סרטון על מוזיקה, חיתוך על הפעמה. סרטון שלם: `music-to-video`. רשת פעימות לפרויקט קיים: `npx hyperframes beats <תיקייה>`. מצריך קובץ מוזיקה מקומי עם פעימה קבועה.
-- **גרפיקה בתנועה (Motion Graphics):** כותרות, מספרים שסופרים, גרפים, לוגו, lower-third, מפות. סקילים: `motion-graphics` (יחידה קצרה), `hyperframes-animation`. סרטון ארוך או מרובה סצנות: `general-video`.
+- **חיתוכים לפי קצב (Beats and Cuts):** סרטון על מוזיקה, חיתוך על הפעמה. סרטון שלם: `hyperframes` (`references/types/music.md`). רשת פעימות לפרויקט קיים: `npx hyperframes beats <תיקייה>`. מצריך קובץ מוזיקה מקומי עם פעימה קבועה.
+- **גרפיקה בתנועה (Motion Graphics):** כותרות, מספרים שסופרים, גרפים, לוגו, lower-third, מפות. סקילים: `hyperframes` (`references/motion.md`) (יחידה קצרה), `hyperframes` (`references/motion.md`). סרטון ארוך או מרובה סצנות: `hyperframes` (`references/film.md`).
 - **ציור ביד (Hand Drawn):** קווים שמצטיירים לאט, סקיצה, איור בסגנון ידני. סקיל: `hand-drawn-video`.
-- **אפקטים על אדם מדבר:** גרפיקה מאחורי האדם ומולו (עיתון, שטר, מנגה, טקסט שמקיף אותו). קטלוג ונקודות לימוד: `references/talking-head-effects.md`. דורש הפרדת נושא; סקילים: `embedded-captions`, `talking-head-recut`.
+- **אפקטים על אדם מדבר:** גרפיקה מאחורי האדם ומולו (עיתון, שטר, מנגה, טקסט שמקיף אותו). קטלוג ונקודות לימוד: `references/talking-head-effects.md`. דורש הפרדת נושא; סקילים: `hyperframes` (`references/captions.md`), `hyperframes` (`references/overlays.md`).
 
 ### אומנות תנועה: קודם שפה אחת, אחר כך אנימציה
 לפני שמגדירים אנימציה: בחר **אישיות תנועה אחת** וקבע שפת תנועה לפרויקט (easing, יחידת זמן, מעברים, stagger). עומק, קצב לחיתוך על מוזיקה (`frames_per_beat`) ו-9:16: `references/motion-craft.md`. כשסרטון נראה "זול", "נוקשה" או "לא עקבי", בדוק שם לפני שמחליפים כלי.
 
+### סקילי HyperFrames (גרסה 0.9): איפה מה נמצא
+הסקיל `hyperframes` הוא נקודת הכניסה, והידע שהיה בסקילים נפרדים (תנועה, כתוביות, שכבות על אדם מדבר, מוזיקה, הסברים, השקות) נמצא ב-`references/` שלו. שני סקילים חדשים:
+- **`reverse-any-video`:** משחזר קובץ וידאו קיים כפרויקט HyperFrames ניתן לעריכה, ומשווה פריים-פריים למקור. *דורש HyperFrames Pro.* אם הכלי מסרב, מוסרים למשתמש את קישור השדרוג ואת הפקודה `fix` להרצה בעצמו. **אל מריצים `billing`.** רק על וידאו שיש למשתמש זכות להשתמש בו.
+- **`style-sampling`:** פרק חדש בסגנון מוכח (Collage, Finance, Animated Science, 3D Brand, 3D True Crime) על נושא של המשתמש. לא משתמשים בפנים, קול, לוגו או שם של יוצר מקורי.
+- **סקירת וידאו לפני מסירה:** `hyperframes/references/review.md` (`npx hyperframes check --json` ואז `snapshot --review`, ובדיקת עוצמה ב-`audio`). ממליץ להריץ לפני `video-qa-delivery`.
+**פרטיות:** הסקילים האלה שולחים "הערת שימוש" ל-HyperFrames (מקושרת לחשבון אם מחוברים) בתחילת הפעלה. יש לומר זאת למשתמש פעם אחת ולכבד "לא".
+
 ### אוצר מילים של תנועה (במקום "תעשה יפה")
 "תעשה יפה" לא אומר לקלוד כלום. שאל או קבע איזה סוג תנועה בדיוק, ותרגם למה שקיים אצלנו:
-- **כתיב קינטי (Kinetic Type):** מילים שנכנסות ומתחלפות בקצב הקריינות. סקילים: `motion-graphics`, `hyperframes-animation` (אפקטי טקסט).
-- **Morph:** אלמנט אחד שמשנה צורה, גודל או צבע בלי חיתוך. סקיל: `hyperframes-keyframes` (MorphSVG).
+- **כתיב קינטי (Kinetic Type):** מילים שנכנסות ומתחלפות בקצב הקריינות. סקילים: `hyperframes` (`references/motion.md`), `hyperframes` (`references/motion.md`) (אפקטי טקסט).
+- **Morph:** אלמנט אחד שמשנה צורה, גודל או צבע בלי חיתוך. סקיל: `hyperframes` (`references/motion.md`) (MorphSVG).
 - **Stroke Draw:** קו שמצטייר ונהפך לצורה, אייקון או כתב יד. סקיל: `hand-drawn-video`.
-- **Stagger:** אלמנטים נכנסים בזה אחר זה בהשהיה קבועה (GSAP `stagger`). סקיל: `hyperframes-animation`.
-- **חלקיקים תלת-ממדיים (3D Particles):** נקודות או צורות בעומק. סקילים: `hyperframes-animation` (מתאם Three.js), `threejs-postprocessing`.
+- **Stagger:** אלמנטים נכנסים בזה אחר זה בהשהיה קבועה (GSAP `stagger`). סקיל: `hyperframes` (`references/motion.md`).
+- **חלקיקים תלת-ממדיים (3D Particles):** נקודות או צורות בעומק. סקילים: `hyperframes` (`references/motion.md`) (מתאם Three.js), `threejs-postprocessing`.
 בהנחיה לקלוד כתוב: עיקרון התנועה, מה זז, באיזה קצב (easing), ומה *אסור* (למשל פיצוצי חלקיקים, זוהר מוגזם, קפיצה בולטת).
 
 ## שלב 0: שאלות פתיחה (שאל בבת אחת, לא אחת אחת)
