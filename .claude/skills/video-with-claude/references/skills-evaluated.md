@@ -11,4 +11,7 @@
 | `google/skills` (178 סקילים) | **נבחרו 4** | `gemini-api`, `gemini-live-api`, `gemini-interactions-api`, `finding-google-skills`. השאר היו מכבידים על כל סשן. |
 | `Manim`, `Claude Drawing`, `Claude Animation Base`, `Huashu Art Motion`, `Motion (LunaAI519)`, `JavaScript Animation` | **לא נבדקו לעומק** | הופיעו במאמר "9 skills" בלבד. `Motion` צורך קרדיטים ב-Higgsfield; `Manim` ברישיון לא מסחרי (ManimGL). |
 
+| `OpenMontage` (AGPLv3) | **מוזג כרעיונות** | לא הועתק קוד או טקסט (רישיון). נכתבו מחדש: `openmontage-lessons.md`, `animation-recipes.md`, `hebrew-rtl-kit.md`, `video-audio-mix/references/lyria-prompting-and-levels.md`, וארבעה כלי בדיקה ב־`video-qa-delivery`/`ai-api-setup`. לא הותקן: 700 קבצי סקילים, 60 ספקים. |
+| `awesome-opus5-5-videos` (703 פרומפטים) | **מוזג** | הלקח הוא "פרומפט כמפרט": נכנס כבלוק "מפרט טכני" ב־`script-table-template.md`. אין התקנה. מקור שיווקי חלקית, לא כל הטענות אומתו. |
+
 כלל: לפני התקנה של סקיל חיצוני, קוראים את הקוד ואת הרישיון, וסורקים תבניות מסוכנות (`curl | sh`, הרצת פקודות מ-README).
