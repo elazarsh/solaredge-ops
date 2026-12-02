@@ -33,3 +33,9 @@ bash scripts/export_audio.sh out/film_v1.mp4 out/film_audio.mp3                 
 
 ## משוב ותיקונים
 הערה טובה: איפה / מה / מה רוצים. מסדרים לפי סדר העבודה (תסריט, קול, תמונה, מעבר, סאונד). מתקנים רק מה ששונה, שומרים גרסאות בשם (`v1`, `v2`).
+
+## כלי בדיקה דטרמיניסטיים (בלי מודל, בלי רשת; בדיקות ב־`tests/`)
+- `scripts/audio_qa.py קובץ`: עוצמה (LUFS/LRA), שיא, קליפינג, שתיקה בתחילה/בסוף, פערי שתיקה. `--json` לפלט מכונה.
+- `scripts/narration_diff.py narr.md words.json`: תמלול מול תסריט מילה-מילה, עם זמן לכל הבדל, WER, וסימון חשד ASR (ספרה/מילה). הבדל = להקשיב בזמן המצוין ולתקן מילה בודדת.
+- `scripts/srt_tool.py build|lint`: כתוביות מ־words.json (בלי ניקוד, RLM, מרווח בין כתוביות) ובדיקת SRT (חפיפה, משך, שורות, קצב קריאה). מספרי העברית הם נקודת פתיחה.
+- פנקס עלויות: `ai-api-setup/scripts/cost_ledger.py`. הרצת הבדיקות: `python3 -m unittest discover -s .claude/skills/video-qa-delivery/tests`.

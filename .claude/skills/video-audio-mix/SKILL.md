@@ -32,5 +32,7 @@ bash scripts/master.sh body.mp4 out/mix.wav out/film_v1.mp4 out/mix.mp3   # loud
 ```
 יעד −14 LUFS (סטנדרט סרטונים); הקראה ברורה מעל המוזיקה. בדוק עם `video-qa-delivery/scripts/check_video.py` (מציג LUFS וקליפינג).
 
+פרומפט מפורט ל־Lyria (חלונות זמן, נקודת סנכרון, דגם Clip מול מלא, בדיקת אורך) ומספרי מיקס: `references/lyria-prompting-and-levels.md`. בדיקת מספרים אחרי מיקס: `video-qa-delivery/scripts/audio_qa.py`.
+
 ## 4. בדיקה כנה
 לא ניתן "להקשיב" כאן: דווח שהמיקס נבדק מספרית (LUFS, קליפינג, אורך) ולא בשמיעה, והמשתמש מאזין. אם המוזיקה מכסה על הקול: להגדיל `duck_music` (0.6–0.7) או להנמיך `gain`.
